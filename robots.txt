@@ -1,0 +1,5 @@
+# edupacotes.com.br
+User-agent: *
+Allow: /
+
+Sitemap: https://edupacotes.com.br/sitemap.xml
