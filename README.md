@@ -37,9 +37,13 @@ O script reconstrói o hub, os índices por jogo, as páginas de post e o
 Os `.py` e o `noticias.json` ficam versionados aqui, mas não precisam ser
 servidos ao visitante.
 
-## Imagens que ainda faltam
+## Publicação na HostGator
 
-`img/depoimento-2`, `img/depoimento-5` e os quatro ícones de jogo
-(`img/jogo-township.jpg`, `jogo-royal-match.jpg`, `jogo-gardenscapes.jpg`,
-`jogo-homescapes.jpg`). O `app.js` esconde sozinho a imagem que não existe,
-então o site não quebra.
+A HostGator clona este repositório pelo cPanel (Git Version Control) e o
+`.cpanel.yml` copia para o document root
+`/home2/edua8241/edupacotes.com.br` apenas o que o visitante usa: os `.html`,
+`assets/`, `img/`, `sitemap.xml` e `robots.txt`. O `noticias.json`, os `.py`
+de `gen/` e este README ficam versionados sem serem servidos.
+
+Atualizar o site no ar: cPanel » Files » Git Version Control » Manage »
+Pull or Deploy » **Update from Remote** e depois **Deploy HEAD Commit**.
